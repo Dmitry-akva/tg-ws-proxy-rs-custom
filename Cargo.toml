@@ -30,7 +30,7 @@ path = "src/main.rs"
 
 [dependencies]
 # Multiplexed Cloudflare media requests.
-h2 = "=0.4.16"
+h2 = "=0.4.21"
 http = "1"
 bytes = "1"
 socket2 = { version = "0.6", features = ["all"] }
