@@ -23,7 +23,7 @@ jobs:
         outputs:
             tag: ${{ steps.release-tag.outputs.tag }}
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: Calculate rolling release tag
               id: release-tag
@@ -118,7 +118,7 @@ jobs:
                       os: windows-latest
                       win7: true
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: Install pinned Rust toolchain
               if: matrix.target != 'mipsel-unknown-linux-musl' && matrix.target != 'mips-unknown-linux-musl' && !matrix.win7
@@ -214,7 +214,7 @@ jobs:
             TG_ANDROID_KEY_ALIAS: ${{ secrets.TG_ANDROID_KEY_ALIAS }}
             TG_ANDROID_KEY_PASSWORD: ${{ secrets.TG_ANDROID_KEY_PASSWORD }}
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: Decide whether this is a signed build
               shell: bash
@@ -338,7 +338,7 @@ jobs:
             IPK_SDK_FILE: openwrt-sdk-24.10.5-mediatek-filogic_gcc-13.3.0_musl.Linux-x86_64.tar.zst
             IPK_SDK_SHA256: 0fa98c542ee07f1423ebcdce19aed464bc7f8008ef2cbe83cb723ec694ed8c56
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: Download and verify OpenWrt SDKs
               shell: bash
@@ -435,7 +435,7 @@ jobs:
                     - target: x86_64-unknown-linux-musl
                       qemu: qemu-x86_64-static
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: Install UPX and qemu-user-static
               env:

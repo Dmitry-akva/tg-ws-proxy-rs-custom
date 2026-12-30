@@ -37,7 +37,7 @@ jobs:
         name: rehearse stable and beta release notes
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
             - name: Prepare stable and beta notes from one source
               shell: bash
               run: |
@@ -81,7 +81,7 @@ jobs:
                     - target: x86_64-unknown-linux-musl
                       qemu: qemu-x86_64-static
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: Install nightly + rust-src
               if: matrix.build_std
@@ -162,7 +162,7 @@ jobs:
             matrix:
                 target: [x86_64-win7-windows-msvc, i686-win7-windows-msvc]
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: Install dated nightly toolchain
               run: rustup toolchain install nightly-2026-12-23 --profile minimal --component rust-src --component llvm-tools
@@ -181,7 +181,7 @@ jobs:
         name: rehearse the android release job
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             # For keytool, below. release.yml pins the same JDK.
             - name: Set up JDK 17
