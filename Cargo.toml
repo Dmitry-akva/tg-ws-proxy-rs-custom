@@ -105,7 +105,7 @@ rustls = { version = "0.23", default-features = false, features = [
 ] }
 rustls-pki-types = "1"
 # Bundled Mozilla root cert store (used by the default TLS connector)
-webpki-roots = "0.26"
+webpki-roots = "1.0"
 # Async TLS streams used by the Cloudflare HTTP/2 transport and WebSocket TLS
 tokio-rustls = { version = "0.26", default-features = false, features = [
     "ring",
