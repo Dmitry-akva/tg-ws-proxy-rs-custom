@@ -61,7 +61,7 @@ jobs:
 
                   # Remove the previous release object but keep its Git tag.
                   # The same release URL/tag is reused on every push.
-                  release_id="$(gh api "repos/${GITHUB_REPOSITORY}/releases/tags/${RELEASE_TAG}" --jq .id 2>/dev/null || true)"
+                  release_id="$(gh api --paginate "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --jq ".[] | select(.tag_name == \"${RELEASE_TAG}\") | .id")"
                   if [[ -n "$release_id" ]]; then
                       gh api --method DELETE "repos/${GITHUB_REPOSITORY}/releases/${release_id}"
                   fi
