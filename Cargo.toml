@@ -62,7 +62,7 @@ tungstenite = { version = "0.24", default-features = false, features = [
 # AES-256-CTR encryption for MTProto obfuscation
 aes = "0.8"
 ctr = "0.9"
-cipher = "0.4"
+cipher = "0.5"
 
 # SHA-256 for MTProto key derivation
 sha2 = "0.10"
