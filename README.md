@@ -162,7 +162,7 @@ Run over SSH **on the router**:
 Download the installer to a file, inspect it, and only then run it:
 
 ```sh
-wget -O /tmp/tg-ws-proxy-install.sh https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs/main/install.sh
+wget -O /tmp/tg-ws-proxy-install.sh https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs-custom/main/install.sh
 vi /tmp/tg-ws-proxy-install.sh
 sh /tmp/tg-ws-proxy-install.sh
 ```
@@ -248,7 +248,7 @@ elsewhere.
 Run over SSH **on the router**:
 
 ```sh
-curl -fL https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs/main/install.sh -o /tmp/tg-ws-proxy-install.sh
+curl -fL https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs-custom/main/install.sh -o /tmp/tg-ws-proxy-install.sh
 vi /tmp/tg-ws-proxy-install.sh
 sh /tmp/tg-ws-proxy-install.sh
 ```

@@ -14,7 +14,7 @@ info() { printf "${C}%s${N}\n" "$1"; }
 warn() { printf "${Y}%s${N}\n" "$1"; }
 die()  { printf "${R}error: %s${N}\n" "$1" >&2; exit 1; }
 
-REPOSITORY="${TG_WS_PROXY_REPOSITORY:-Dmitry-akva/tg-ws-proxy-rs}"
+REPOSITORY="${TG_WS_PROXY_REPOSITORY:-Dmitry-akva/tg-ws-proxy-rs-custom}"
 CHANNEL="${TG_WS_PROXY_RELEASE_CHANNEL:-stable}"
 USE_UPX="${TG_WS_PROXY_UPX:-0}"
 ARCHIVE_FILE=''

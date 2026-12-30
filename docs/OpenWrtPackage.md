@@ -221,7 +221,7 @@ core IPKs, per-router optimization wrappers or package feeds.
 Run on the router as root:
 
 ```sh
-wget -O /tmp/tg-ws-proxy-install.sh https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs/main/install.sh
+wget -O /tmp/tg-ws-proxy-install.sh https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs-custom/main/install.sh
 vi /tmp/tg-ws-proxy-install.sh
 sh /tmp/tg-ws-proxy-install.sh
 ```
@@ -323,7 +323,7 @@ The LuCI page moves from **Services → Telegram WS Proxy** to
 ## Local assets
 
 When the router cannot reach GitHub, download the files **on a computer**
-that can. From one [release](https://github.com/Dmitry-akva/tg-ws-proxy-rs/releases),
+that can. From one [release](https://github.com/Dmitry-akva/tg-ws-proxy-rs-custom/releases),
 save these three assets into an empty directory, preserving their filenames:
 
 - The `tg-ws-proxy-*.tar.gz` for your router's CPU (for example,
@@ -337,7 +337,7 @@ install streams it directly to the shell. Use the tag of the release you chose:
 
 ```sh
 TAG=v2.7.2
-curl -fL "https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs/$TAG/install.sh" -o install.sh
+curl -fL "https://raw.githubusercontent.com/Dmitry-akva/tg-ws-proxy-rs-custom/$TAG/install.sh" -o install.sh
 ```
 
 With one archive and one LuCI package in the directory, run the following
