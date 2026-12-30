@@ -47,7 +47,7 @@ jobs:
               run: |
                   set -euo pipefail
                   output="${RUNNER_TEMP}/release-notes.md"
-                  .github/scripts/prepare-release-notes.sh "$RELEASE_TAG" "$output"
+                  bash .github/scripts/prepare-release-notes.sh "$RELEASE_TAG" "$output"
                   echo "path=$output" >> "$GITHUB_OUTPUT"
 
             - name: Move rolling tag and create draft release
