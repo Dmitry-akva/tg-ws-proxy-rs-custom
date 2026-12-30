@@ -55,7 +55,7 @@ tokio-tungstenite = { version = "0.24", default-features = false, features = [
     "connect",
     "handshake",
 ] }
-tungstenite = { version = "0.24", default-features = false, features = [
+tungstenite = { version = "0.30", default-features = false, features = [
     "handshake",
 ] }
 
