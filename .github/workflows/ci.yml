@@ -186,7 +186,7 @@ jobs:
       # sets Gradle up the same way, and the point of this job is that what it
       # builds is what the release builds. Bump both together or neither.
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@017a9effdb900e5b5b2fddfb590a105619dca3c3 # v4.4.2
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
 
       # The runner images ship a single NDK and bump it without notice, which
       # silently changes the toolchain used to cross-compile the native library.
@@ -441,7 +441,7 @@ jobs:
           java-version: "17"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@017a9effdb900e5b5b2fddfb590a105619dca3c3 # v4.4.2
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
 
       # Same pin, and the same reasoning, as the `android` job above: the
       # version lives only in android/gradle/libs.versions.toml.
