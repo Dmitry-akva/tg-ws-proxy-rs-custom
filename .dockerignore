@@ -1,0 +1,8 @@
+target/
+.git/
+.github/
+.cargo/*
+!.cargo/config.toml
+Dockerfile
+.dockerignore
+*.log
