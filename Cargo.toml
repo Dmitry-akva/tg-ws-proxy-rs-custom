@@ -71,7 +71,7 @@ sha2 = "0.10"
 hmac = "0.12"
 
 # Random bytes for handshake generation
-rand = "0.9"
+rand = "0.10"
 
 # Hex encoding / decoding utilities
 hex = "0.4"
