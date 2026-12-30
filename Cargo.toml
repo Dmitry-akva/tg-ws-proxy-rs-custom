@@ -50,7 +50,7 @@ tokio = { version = "1", features = [
 ] }
 
 # WebSocket protocol with TLS support
-tokio-tungstenite = { version = "0.24", default-features = false, features = [
+tokio-tungstenite = { version = "0.30", default-features = false, features = [
     "rustls-tls-webpki-roots",
     "connect",
     "handshake",
